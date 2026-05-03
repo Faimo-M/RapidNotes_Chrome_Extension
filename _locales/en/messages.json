@@ -1,0 +1,9 @@
+{
+  "new_note": { "message": "New Note" },
+  "save_button": { "message": "Save Note" },
+  "input_placeholder": { "message": "Enter your note..." },
+  "clear_button": { "message": "Clear Notes" },
+  "saved_success": { "message": "Saved successfully!" },
+  "all_notes_cleared": { "message": "All notes have been deleted!" },
+  "note_deleted_success": { "message": "Note deleted successfully!" }
+}

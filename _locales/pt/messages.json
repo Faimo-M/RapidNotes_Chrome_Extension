@@ -1,0 +1,9 @@
+{
+  "new_note": { "message": "Nova Nota" },
+  "save_button": { "message": "Guardar Nota" },
+  "input_placeholder": { "message": "Digite sua nota..." },
+  "clear_button": { "message": "Limpar Notas" },
+  "saved_success": { "message": "Guardado com sucesso!" },
+  "all_notes_cleared": { "message": "Todas as notas foram apagadas!" },
+  "note_deleted_success": { "message": "Nota deletada com sucesso!" }
+}
